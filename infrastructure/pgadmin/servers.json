@@ -1,0 +1,15 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "StudentSite PostgreSQL",
+      "Group": "StudentSite",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "educational_site_dev",
+      "Username": "educational_user",
+      "Password": "local_dev_password",
+      "SSLMode": "prefer",
+      "ConnectNow": true
+    }
+  }
+}

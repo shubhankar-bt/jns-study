@@ -1,0 +1,1 @@
+import {AdminLayout,SimpleTable} from '@/components/admin-ui';export default function Page(){return <AdminLayout title="Attachments"><p>Attach hosted PDF links to articles.</p><SimpleTable type="attachments"/></AdminLayout>}

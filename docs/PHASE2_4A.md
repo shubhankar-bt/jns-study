@@ -1,0 +1,1 @@
+Phase 2.4A: profile editing, admin student creation, staging configuration. No migration. Local secrets remain in original config and Git history; rotate and sanitize before push. Password and email workflows remain pending. Run release validation and restart updated backend. Test with disposable accounts.

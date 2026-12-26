@@ -1,0 +1,2 @@
+import { AdminLayout, SimpleTable } from '@/components/admin-ui';
+export default function AdminAttachmentsPage() { return <AdminLayout title="Attachments"><p>Manage the downloadable resources connected to your posts.</p><div className="upload-panel"><div className="file-icon"><input type="file" aria-label="Upload attachment" /></div><div><strong>Drop a file here or browse</strong><span>PDF, DOCX, or image up to 10 MB</span></div></div><SimpleTable type="attachments" /></AdminLayout>; }

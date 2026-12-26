@@ -1,0 +1,72 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java / Spring Boot
+target/
+*.class
+*.log
+logs/
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+.vercel/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p12
+
+# Local configuration
+application-local.yml
+application-local.properties
+application-local.yaml
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.swp
+*.zip
+
+# Inactive frontend
+/student-site-frontend/
+
+# Database backups
+*.dump
+*.backup
+
+# Security and local configuration
+.env
+.env.*
+application*.properties
+R2-SETUP.txt
+*.pem
+*.key
+*.jks
+*.p12
+*.dump
+
+# Generated files and backups
+*.bak
+*.save
+*.log
+*.tsbuildinfo
+node_modules/
+.next/
+target/
+.idea/
+.vscode/
+.DS_Store
