@@ -54,7 +54,7 @@ sequenceDiagram
     S-->>B: HttpOnly CSRF cookie and response token
     B->>S: POST /api/v1/auth/login + CSRF header
     S->>D: Validate credentials and account state
-    S-->>B: Access and refresh cookies; clear old CSRF
+    S-->>B: Set access and refresh cookies and clear the old CSRF cookie
     B->>S: GET /api/v1/auth/csrf
     S-->>B: New CSRF token
     B->>S: GET /api/v1/users/me
